@@ -16,7 +16,7 @@ Also try to make your code [DRY (Dont Repeat Yourself)](https://en.wikipedia.org
 - [Scriptable object](#scriptable-object)
 
 ------
-### Namespaces
+# Namespaces
 The namespace name is written in PascalCasing. The lines in the namespaces should should not exstend a chracter count of 120.
 Every class, scriptableObject and struct needs to be inside of a namespace.
 ```cs
@@ -52,7 +52,7 @@ namespace ExampleNamespace
 ```
 
 ------
-### Classes
+# Classes
 The Class name is written in PascalCasing.
 If the function GetComponent is used to get a component from this gameObject you use RequireComponent above the class. I suggest using the 'sealed' and 'abstract' keywords to minmize confusion.
 ```cs
@@ -95,7 +95,7 @@ Within each of these groups order by access:
 - private
 
 ------
-### Functions
+# Functions
 All functions and events perform some form of action, whether its getting info, calculating data, or causing something to explode. Therefore, all functions should **start with verbs**. They should be worded in the present tense whenever possible. They should also have some context as to what they are doing.
 
 When writing a function that does not change the state of or modify any object and is purely for getting information, state, or computing a yes/no value, it should ask a question. This should also follow the verb rule.
@@ -199,7 +199,7 @@ public void ExampleFunction(
 ```
 
 ------
-### Variables
+# Variables
 When writing a function that does not change the state of or modify any object and is purely for getting information, state, or computing a yes/no value, it should ask a question. This should also follow the verb rule.
 
 This is extremely important as if a question is not asked, it may be assumed that the function performs an action and is returning whether that action succeeded.
@@ -284,7 +284,7 @@ public int ExampleInteger
     }
 }
 ```
-#### Hungarian notation
+## Hungarian notation
 
 We don't do that here. It's crucial to note that Hungarian notation is considered a suboptimal practice in coding standards.
 
@@ -309,7 +309,7 @@ This also apply to collections. They follow the same naming rules as mentioned b
 ```
 
 ------
-### Structs
+# Structs
 The struct name is written in PascalCasing and everything inside the struct follows the usual code conventions.
 ```cs
 public struct ExampleStruct
@@ -320,7 +320,7 @@ public struct ExampleStruct
 ```
 
 ------
-### Enums
+# Enums
 The enum name is written in PascalCasing while the constants are in FULL_CAPITALS with snake_casing.
 ```cs
 enum ExampleEnum
@@ -331,7 +331,7 @@ enum ExampleEnum
 ```
 
 ------
-### If statements
+# If statements
 When there is only 1 line of code after an if statement it comes right after it and same with the else.
 ```cs
 if (_exampleBoolean)
@@ -377,7 +377,7 @@ if (canBeCallled)
     ExampleFunction();
 ```
 
-##### ternary operator
+## ternary operator
 I highly recommand ternary operators when dynamicly change 1 varible. Also a note, don't make them to big, no ternary operator in ternary operator.
 ```cs
 // bad example
@@ -391,7 +391,7 @@ _exampleFloat = _exampleBoolean ? 1 : 69;
 ```
 
 ------
-### Loops
+# Loops
 For better performance (even very small) we make the length it's own (local)varible.
 ```cs
 int listLength = _exampleList.Length;
@@ -402,7 +402,7 @@ for (int i = 0; i < listLength; i++)
 ```
 
 ------
-### Scriptable object
+# Scriptable object
 Scriptable objects holds data and/or settings, this needs to be reflected in the name. Do not forget the CreateAssetMenu attribute and put it in the correct namespace.
 ```cs
 [CreateAssetMenu(fileName = "NewGunData", menuName = "Gun Data")]
