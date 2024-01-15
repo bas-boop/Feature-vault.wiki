@@ -11,7 +11,7 @@ The following stuff is what are all in Feature-vault.
 * Enum extensions
 
 ## Features
-* Groundchecker
+* [UniversalGroundchecker](https://github.com/bas-boop/Feature-vault/wiki/Universal-groundchecker)
 * 2D playermovement
 
 ## Tools
