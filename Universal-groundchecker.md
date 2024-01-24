@@ -11,8 +11,14 @@ To use `UniversalGroundchecker` in your Unity project, follow the instructions:
 
 # Usage
 
-![image](https://github.com/bas-boop/Feature-vault/assets/70578065/4b877646-b09b-482b-8419-c374e024c45d)
-![image](https://github.com/bas-boop/Feature-vault/assets/70578065/58508828-d852-4531-be04-a9732526d601)
+<details>
+<summary>Click to expand: 3D example</summary>
+<IMG src="https://github.com/bas-boop/Feature-vault/assets/70578065/4b877646-b09b-482b-8419-c374e024c45d"  alt="image.png"/>
+</details>
+<details>
+<summary>Click to expand: 2D example</summary>
+<IMG src="https://github.com/bas-boop/Feature-vault/assets/70578065/58508828-d852-4531-be04-a9732526d601"  alt="image.png"/>
+</details>
 
 ## Events
 | Events| Description |
